@@ -40,12 +40,28 @@
 		"autores": "Muzlera, A., Sobrero, P., Agaras, B., Valverde, C."
 	},
 	{
+		"paperId": 184,
+		"fechaPublicacion": "2024",
+		"titulo": "Creating pathways for collaboration between Argentina and the UK to utilise microbial biofilms in sustainable agriculture",
+		"publicadoEn": "",
+		"enlace": "https://doi.org/10.1186/s43170-024-00227-0",
+		"autores": "Abdian, P.L., Cámara, M., Cassan, F.D., Castrillo, G., Díaz, M., Gonzalez Anta, G., Hodge, C., Slater-Jefferies, J., MacPhee, C.E., Moriconi, E., Rakowska, P.D., Raval, R., Ross, D., Sandoval, J.F., Serra, D.O., Valverde, C., Webb, J.S., Winters, A."
+	},
+	{
 		"paperId": 105,
 		"fechaPublicacion": "2023",
 		"titulo": "Comparative genomics and informational content analysis uncovered internal regions of the core genes rpoD, pepN and gltX for an MLSA with genome-level resolving power within the genus Pseudomonas",
 		"publicadoEn": "Molecular Phylogenetics and Evolution",
 		"enlace": "https://doi.org/10.1016/j.ympev.2022.107663",
 		"autores": "Garavaglia, M., Muzlera, A., Valverde, C."
+	},
+	{
+		"paperId": 185,
+		"fechaPublicacion": "2023",
+		"titulo": "Lettuce growth improvement by Azospirillum argentinense and fluorescent Pseudomonas co-inoculation depends on strain compatibility",
+		"publicadoEn": "",
+		"enlace": "https://doi.org/10.1016/j.apsoil.2023.104969",
+		"autores": "Díaz, P.R., Merlo, F., Carrozzi, L., Valverde, C., Creus, C.M. & Maroniche, G."
 	},
 	{
 		"paperId": 106,
@@ -94,6 +110,30 @@
 		"publicadoEn": "Journal of Biological Education",
 		"enlace": "https://doi.org/10.1080/00219266.2020.1757482",
 		"autores": "Lagares, A. Jr., Garavaglia, M., Robledo, N., Valverde, C., Goñi, S., Lozano, M."
+	},
+	{
+		"paperId": 186,
+		"fechaPublicacion": "2022",
+		"titulo": "Azospirillum baldaniorum Sp245 exploits Pseudomonas fluorescens A506 biofilm to overgrow in dual-species macrocolonies",
+		"publicadoEn": "",
+		"enlace": "https://doi.org/10.1111/1462-2920.16195",
+		"autores": "Díaz, P.R., Romero, M., Pagnussat, L., Amenta, M., Valverde, C., Camara, M., Creus, C.M. & Maroniche, G."
+	},
+	{
+		"paperId": 187,
+		"fechaPublicacion": "2022",
+		"titulo": "Agronomic efficiency and genome mining analysis of the wheat-biostimulant rhizospheric bacterium Pseudomonas pergaminensis sp. nov. strain 1008T",
+		"publicadoEn": "",
+		"enlace": "https://doi.org/10.3389/fpls.2022.894985",
+		"autores": "Díaz, M., Bach, T., González Anta, G., Agaras, B., Wibberg, D., Noguera, F., Canciani, W. & C. Valverde."
+	},
+	{
+		"paperId": 188,
+		"fechaPublicacion": "2021",
+		"titulo": "Structural studies on the O-specific polysaccharide and biological activity of the lipopolysaccharide from Pseudomonas donghuensis strain SVBP6, with antifungal activity against the phytopathogenic fungus Macrophomina phaseolina",
+		"publicadoEn": "",
+		"enlace": "https://doi.org/10.1016/j.ijbiomac.2021.05.187",
+		"autores": "Zdorovenko, E.L., Dmitrenok, A.S., Masi, M., Castaldi, S., Muzio, F.M., Isticato, R., Valverde, C., Knirel, Y.A., Evidente, A."
 	},
 	{
 		"paperId": 112,
