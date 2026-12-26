@@ -3,7 +3,7 @@
 		"paperId": 100,
 		"fechaPublicacion": "2024",
 		"titulo": "Variability in maize seed bacterization and survival correlating with root colonization by Pseudomonas isolates with plant-probiotic traits.",
-		"publicadoEn": "PLANTS",
+		"publicadoEn": "Plants",
 		"enlace": "https://doi.org/10.3390/plants13152130",
 		"autores": "Lorch, M., Valverde, C., Agaras, B."
 	},
@@ -11,7 +11,7 @@
 		"paperId": 101,
 		"fechaPublicacion": "2025",
 		"titulo": "Autochthonous isolate Pseudomonas 42P4 as a sustainable strategy to control Rhizoctonia solani and promote growth of tomato plants.",
-		"publicadoEn": "J NATURAL PESTICIDE RESEARCH",
+		"publicadoEn": "J Natural Pesticide Research",
 		"enlace": "https://doi.org/10.1016/j.napere.2025.100164",
 		"autores": "Pérez-Rodriguez, M., Lucero, G., Agaras, B., Lobato-Ureche, M., Fernández, M., Espino, M., Cohen, A."
 	},
@@ -43,7 +43,7 @@
 		"paperId": 184,
 		"fechaPublicacion": "2024",
 		"titulo": "Creating pathways for collaboration between Argentina and the UK to utilise microbial biofilms in sustainable agriculture",
-		"publicadoEn": "",
+		"publicadoEn": "CABI Agriculture and Bioscience",
 		"enlace": "https://doi.org/10.1186/s43170-024-00227-0",
 		"autores": "Abdian, P.L., Cámara, M., Cassan, F.D., Castrillo, G., Díaz, M., Gonzalez Anta, G., Hodge, C., Slater-Jefferies, J., MacPhee, C.E., Moriconi, E., Rakowska, P.D., Raval, R., Ross, D., Sandoval, J.F., Serra, D.O., Valverde, C., Webb, J.S., Winters, A."
 	},
@@ -59,7 +59,7 @@
 		"paperId": 185,
 		"fechaPublicacion": "2023",
 		"titulo": "Lettuce growth improvement by Azospirillum argentinense and fluorescent Pseudomonas co-inoculation depends on strain compatibility",
-		"publicadoEn": "",
+		"publicadoEn": "Applied Soil Ecology",
 		"enlace": "https://doi.org/10.1016/j.apsoil.2023.104969",
 		"autores": "Díaz, P.R., Merlo, F., Carrozzi, L., Valverde, C., Creus, C.M. & Maroniche, G."
 	},
@@ -115,7 +115,7 @@
 		"paperId": 186,
 		"fechaPublicacion": "2022",
 		"titulo": "Azospirillum baldaniorum Sp245 exploits Pseudomonas fluorescens A506 biofilm to overgrow in dual-species macrocolonies",
-		"publicadoEn": "",
+		"publicadoEn": "Environmental Microbiology",
 		"enlace": "https://doi.org/10.1111/1462-2920.16195",
 		"autores": "Díaz, P.R., Romero, M., Pagnussat, L., Amenta, M., Valverde, C., Camara, M., Creus, C.M. & Maroniche, G."
 	},
@@ -123,7 +123,7 @@
 		"paperId": 187,
 		"fechaPublicacion": "2022",
 		"titulo": "Agronomic efficiency and genome mining analysis of the wheat-biostimulant rhizospheric bacterium Pseudomonas pergaminensis sp. nov. strain 1008T",
-		"publicadoEn": "",
+		"publicadoEn": "Frontiers in Plant Science",
 		"enlace": "https://doi.org/10.3389/fpls.2022.894985",
 		"autores": "Díaz, M., Bach, T., González Anta, G., Agaras, B., Wibberg, D., Noguera, F., Canciani, W. & C. Valverde."
 	},
@@ -131,7 +131,7 @@
 		"paperId": 188,
 		"fechaPublicacion": "2021",
 		"titulo": "Structural studies on the O-specific polysaccharide and biological activity of the lipopolysaccharide from Pseudomonas donghuensis strain SVBP6, with antifungal activity against the phytopathogenic fungus Macrophomina phaseolina",
-		"publicadoEn": "",
+		"publicadoEn": "International Journal of Biological Macromolecules",
 		"enlace": "https://doi.org/10.1016/j.ijbiomac.2021.05.187",
 		"autores": "Zdorovenko, E.L., Dmitrenok, A.S., Masi, M., Castaldi, S., Muzio, F.M., Isticato, R., Valverde, C., Knirel, Y.A., Evidente, A."
 	},
@@ -171,7 +171,7 @@
 		"paperId": 116,
 		"fechaPublicacion": "2018",
 		"titulo": "Genomic insights into the broad antifungal activity, plant-probiotic properties, and their regulation, in Pseudomonas donghuensis strain SVBP6",
-		"publicadoEn": "PLOS ONE",
+		"publicadoEn": "PLoS ONE",
 		"enlace": "https://doi.org/10.1371/journal.pone.0194088",
 		"autores": "Agaras, B., Virolle, M.-J., Iriarte, A., Valverde, C."
 	},
@@ -667,7 +667,7 @@
 		"paperId": 178,
 		"fechaPublicacion": "2017",
 		"titulo": "Quantification of Bacterial Polyhydroxybutyrate Content by Flow Cytometry",
-		"publicadoEn": "BIO-PROTOCOL",
+		"publicadoEn": "Bio-Protocol",
 		"enlace": "https://doi.org/10.21769/bioprotoc.2638",
 		"autores": "Lagares Jr, A., Valverde, C."
 	},
